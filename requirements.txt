@@ -1,0 +1,5 @@
+aiocryptopay==0.4.8
+aiofiles==25.1.0
+aiogram==3.23.0
+
+
